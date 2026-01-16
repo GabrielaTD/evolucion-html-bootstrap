@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparación - Evolución del HTML</title>
+    
+    <!-- Bootstrap local -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100 bg-light">
+    <!-- HEADER -->
+    <header class="bg-primary text-white py-4 shadow">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-2 text-center text-md-start mb-3 mb-md-0">
+                    <img src="img/html5logo.png" alt="Logo HTML5" class="img-fluid" style="max-height: 70px;">
+                </div>
+                <div class="col-md-10 text-center text-md-start">
+                    <h1 class="h2 mb-2">Evolución del HTML: De HTML 1.0 a HTML5</h1>
+                    <p class="lead mb-0">Análisis detallado: HTML 4.01 vs HTML5 - Diferencias clave</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAVEGACIÓN - Enlace "Comparación" activo -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav w-100 justify-content-between">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-house-door me-1"></i>Inicio
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="historia.html">
+                            <i class="bi bi-clock-history me-1"></i>Historia
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="comparacion.html">
+                            <i class="bi bi-arrow-left-right me-1"></i>Comparación
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="ventajas.html">
+                            <i class="bi bi-star-fill me-1"></i>Ventajas
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">
+                            <i class="bi bi-envelope me-1"></i>Contacto
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container my-5 flex-grow-1">
+        <!-- Título principal -->
+        <section class="row justify-content-center mb-5">
+            <div class="col-lg-10">
+                <div class="text-center">
+                    <h2 class="h1 text-primary mb-3">
+                        <i class="bi bi-clipboard2-data me-2"></i>Tabla Comparativa
+                    </h2>
+                    <p class="lead text-muted">
+                        La tabla muestra las diferencias más relevantes entre HTML 4.01 y HTML5 en estructura, 
+                        capacidades y buenas prácticas.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabla Comparativa -->
+        <section class="row justify-content-center">
+            <div class="col-lg-12">
+                <div class="card border-0 shadow-lg">
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-hover mb-0">
+                                <caption class="caption-top p-3 bg-light border-bottom">
+                                    <strong>Comparativa de características: HTML 4.01 vs HTML5</strong>
+                                </caption>
+                                <thead class="table-dark">
+                                    <tr>
+                                        <th scope="col" class="w-25">Característica</th>
+                                        <th scope="col" class="w-35">HTML 4.01</th>
+                                        <th scope="col" class="w-40">HTML5</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th scope="row" class="table-primary">
+                                            <i class="bi bi-diagram-3 me-2"></i>Estructura semántica
+                                        </th>
+                                        <td class="table-light">
+                                            Basado en <code>&lt;div&gt;</code> y etiquetas con significado limitado.
+                                        </td>
+                                        <td class="table-success">
+                                            Introduce <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, 
+                                            <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, 
+                                            <code>&lt;article&gt;</code>, <code>&lt;footer&gt;</code>.
+                                        </td>
+                                    </tr>
+                                    
+                                    <tr>
+                                        <th scope="row" class="table-primary">
+                                            <i class="bi bi-camera-video me-2"></i>Multimedia
+                                        </th>
+                                        <td class="table-light">
+                                            Dependía de plugins (por ejemplo Flash).
+                                        </td>
+                                        <td class="table-success">
+                                            Soporte nativo con <code>&lt;video&gt;</code> y <code>&lt;audio&gt;</code>.
+                                        </td>
+                                    </tr>
+                                    
+                                    <tr>
+                                        <th scope="row" class="table-primary">
+                                            <i class="bi bi-input-cursor-text me-2"></i>Formularios
+                                        </th>
+                                        <td class="table-light">
+                                            Campos básicos sin validación integrada.
+                                        </td>
+                                        <td class="table-success">
+                                            Nuevos tipos (<code>email</code>, <code>date</code>, <code>number</code>) 
+                                            y validación nativa.
+                                        </td>
+                                    </tr>
+                                    
+                                    <tr>
+                                        <th scope="row" class="table-primary">
+                                            <i class="bi bi-phone me-2"></i>Compatibilidad móvil
+                                        </th>
+                                        <td class="table-light">
+                                            No diseñado para dispositivos móviles.
+                                        </td>
+                                        <td class="table-success">
+                                            Optimizado para responsive (meta viewport, mejores prácticas).
+                                        </td>
+                                    </tr>
+                                    
+                                    <tr>
+                                        <th scope="row" class="table-primary">
+                                            <i class="bi bi-palette me-2"></i>Gráficos
+                                        </th>
+                                        <td class="table-light">
+                                            Solo imágenes (externas).
+                                        </td>
+                                        <td class="table-success">
+                                            Canvas y SVG para gráficos dinámicos.
+                                        </td>
+                                    </tr>
+                                    
+                                    <tr>
+                                        <th scope="row" class="table-primary">
+                                            <i class="bi bi-gear me-2"></i>APIs
+                                        </th>
+                                        <td class="table-light">
+                                            No incluye APIs nativas.
+                                        </td>
+                                        <td class="table-success">
+                                            Incluye Web Storage, Geolocation, Drag & Drop, Web Workers.
+                                        </td>
+                                    </tr>
+                                    
+                                    <tr>
+                                        <th scope="row" class="table-primary">
+                                            <i class="bi bi-file-code me-2"></i>Doctype
+                                        </th>
+                                        <td class="table-light">
+                                            Doctype largo y más complejo.
+                                        </td>
+                                        <td class="table-success">
+                                            Muy simple: <code>&lt;!DOCTYPE html&gt;</code>
+                                        </td>
+                                    </tr>
+                                    
+                                    <tr>
+                                        <th scope="row" class="table-primary">
+                                            <i class="bi bi-universal-access me-2"></i>Accesibilidad
+                                        </th>
+                                        <td class="table-light">
+                                            Limitada; dependía del autor y técnicas externas.
+                                        </td>
+                                        <td class="table-success">
+                                            Mejor soporte gracias a semántica y ARIA.
+                                        </td>
+                                    </tr>
+                                </tbody>
+                                <tfoot class="table-dark">
+                                    <tr>
+                                        <td colspan="3" class="text-center">
+                                            <small>Comparación técnica entre HTML 4.01 (1999) y HTML5 (2014)</small>
+                                        </td>
+                                    </tr>
+                                </tfoot>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-4 mt-auto">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <p class="mb-0">
+                        <i class="bi bi-c-circle me-1"></i> 2025 - Sitio Web Informativo
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS local -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
